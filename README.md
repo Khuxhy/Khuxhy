@@ -5,6 +5,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sakshi+(Khuxhy)+%F0%9F%91%8B;AI+Engineer+%E2%80%A2+LLMs+%E2%80%A2+Agents+%E2%80%A2+RAG;Machine+Learning+%26+Computer+Vision;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangGraph+%E2%80%A2+PyTorch" alt="Typing SVG" />
 </a>
 
+<br/>
+
+<img src="assets/ai-engineer.gif" alt="AI Engineering Pipeline" width="760" />
+
 </div>
 
 ---
@@ -136,14 +140,3 @@ I design and build end-to-end **AI systems**—from **LLM workflows, RAG pipelin
 - **Repo:** [Khuxhy/frog-chaos](https://github.com/Khuxhy/frog-chaos)
 
 </details>
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Khuxhy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Khuxhy GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khuxhy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
