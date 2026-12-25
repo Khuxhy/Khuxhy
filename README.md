@@ -2,82 +2,140 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/Khuxhy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sakshi+(Khuxhy)+%F0%9F%91%8B;Building+Local-First+AI+%26+Computer+Vision;PyTorch+%E2%80%A2+Anomalib+%E2%80%A2+Streamlit+%E2%80%A2+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sakshi+(Khuxhy)+%F0%9F%91%8B;AI+Engineer+%E2%80%A2+LLMs+%E2%80%A2+Agents+%E2%80%A2+RAG;Machine+Learning+%26+Computer+Vision;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangGraph+%E2%80%A2+PyTorch" alt="Typing SVG" />
 </a>
-
-<br/>
-
-[![GitHub Profile Views](https://komarev.com/ghpvc/?username=Khuxhy&color=0ea5e9&style=flat-square&label=PROFILE+VIEWS)](https://github.com/Khuxhy)
-[![GitHub Followers](https://img.shields.io/github/followers/Khuxhy?style=flat-square&color=6366f1&label=FOLLOWERS)](https://github.com/Khuxhy?tab=followers)
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### 🧠 AI Engineer Profile
 
-- 🔭 Building **local-first AI & computer vision** tools (zero-API-key workflows, edge-friendly models)
-- 🧠 Exploring **unsupervised anomaly detection** (PatchCore), **agentic AI assistants**, and **interactive ML UIs**
-- ⚡ Main stack: **Python**, **PyTorch**, **Anomalib**, **OpenCV**, **Streamlit**, and **JavaScript**
+I design and build end-to-end **AI systems**—from **LLM workflows, RAG pipelines, and multi-agent orchestration** to **deep learning, time-series forecasting, and computer vision**, backed by **FastAPI** and **MongoDB**.
+
+- 🤖 **Generative AI & Agents:** Multi-step agent orchestration (`LangGraph`, `LangChain`), semantic search & RAG (`Qdrant`), structured outputs, prompt engineering, and safety/validation checks
+- 📊 **ML & Deep Learning:** Neural networks, feature engineering, time-series forecasting, and model evaluation (`PyTorch`, `TensorFlow`, `Scikit-learn`)
+- 👁️ **Computer Vision:** Image classification, anomaly detection, and unsupervised learning (`OpenCV`, `Anomalib`)
+- ⚙️ **Backend & Serving:** Production REST APIs with `FastAPI`, `SQL`, `MongoDB`, and interactive apps with `Streamlit`
+
+---
+
+### 🛠️ Interactive Skills Explorer
+
+> Click any category to expand:
+
+<details open>
+<summary><strong>🤖 Generative AI & AI Engineering</strong></summary>
+<br/>
+
+- **Generative AI:** LLMs, RAG, Prompt Engineering, AI Agents, Agent Orchestration, Embeddings, Semantic Search
+- **AI Engineering:** LLM Integration, Structured Output Generation, Model Integration, AI Workflow Development, Validation & Safety Checks
+- **Ecosystem:** `LangChain` · `LangGraph` · `LangSmith` · `Qdrant` · `Groq`
+
+</details>
+
+<details>
+<summary><strong>📊 Machine Learning & Computer Vision</strong></summary>
+<br/>
+
+- **Machine Learning & AI:** Machine Learning, Deep Learning, Neural Networks, Feature Engineering, Model Evaluation, Data Preprocessing, Time-Series Forecasting
+- **Computer Vision:** OpenCV, Image Processing, Anomaly Detection, Unsupervised Learning, Image Classification
+- **Frameworks:** `PyTorch` · `TensorFlow` · `Scikit-learn` · `Anomalib` · `OpenCV`
+
+</details>
+
+<details>
+<summary><strong>⚙️ Programming, Backend & UI</strong></summary>
+<br/>
+
+- **Languages:** `Python` · `SQL`
+- **Backend & Databases:** `FastAPI` · `REST APIs` · `MongoDB`
+- **Apps & Interfaces:** `Streamlit`
+
+</details>
+
+<div align="center">
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+</div>
+
+---
+
+### 🎮 Mini-Game: Debug the AI Pipeline!
+
+*Test your AI Engineering instincts — click a choice to see what happens:*
+
+**Scenario:** Your RAG agent keeps hallucinating API fields when returning JSON to a FastAPI endpoint, and retrieval is returning off-topic chunks. What do you fix?
+
+<details>
+<summary>🅰️ Just increase the LLM temperature to 1.2 and add "please be accurate" to the prompt</summary>
+
+> ❌ **Boom! Latency & hallucinations got worse.** Higher temperature increases randomness, and polite prompts alone don't enforce JSON schemas. Try again!
+
+</details>
+
+<details>
+<summary>🅱️ Add Pydantic structured output + safety validation, tune chunking/embeddings in Qdrant, and trace with LangSmith</summary>
+
+> ✅ **Nailed it!** Structured output guarantees schema compliance for FastAPI, better chunking/embeddings fix semantic retrieval in Qdrant, and LangSmith lets you evaluate each step. 🎉
+
+</details>
+
+<details>
+<summary>🅲️ Replace the vector database with a bigger SQL LIKE query</summary>
+
+> ❌ **Ouch!** Keyword `LIKE` queries miss semantic meaning—stick with vector embeddings & semantic search in `Qdrant` (or hybrid search). Try again!
+
+</details>
 
 ---
 
 ### 🚀 Featured Projects
 
-> Click any card below to expand project details:
-
-<details open>
-<summary><strong>🔍 VisionGuard</strong> — <em>Unsupervised Industrial Defect Detection (Python · PatchCore · Streamlit)</em></summary>
-<br/>
-
-- **What it does:** 100% local visual anomaly detection on MVTec AD (`bottle`) with calibrated defect heatmaps (`[0.10, 0.80]`) and a live Streamlit inspection UI.
-- **Model:** `Patchcore` (`resnet18`, `coreset=0.05`, `k=3`) running on Apple Silicon `mps`.
-- **Recorded Metrics:** `1.0000` Image AUROC · `0.9920` Image F1 · `0.9785` Pixel AUROC.
-- **Repo:** [Khuxhy/Vision-Guard-](https://github.com/Khuxhy/Vision-Guard-)
-
-</details>
-
 <details>
-<summary><strong>🤖 Enterprise AI Assistant</strong> — <em>AI Workflow & Assistant Platform (Python)</em></summary>
+<summary><strong>🤖 Enterprise AI Assistant</strong> — <em>LLM Workflows & Backend Integration (Python)</em></summary>
 <br/>
 
-- **Focus:** Building structured AI assistant workflows in Python.
+- AI assistant architecture combining LLM integration, structured workflows, and backend services.
 - **Repo:** [Khuxhy/enterprise-ai-assistant](https://github.com/Khuxhy/enterprise-ai-assistant)
 
 </details>
 
 <details>
-<summary><strong>🩺 MedAgent</strong> — <em>Medical AI Agent Experiment (Python)</em></summary>
+<summary><strong>🩺 MedAgent</strong> — <em>Agentic AI in Healthcare (Python)</em></summary>
 <br/>
 
-- **Focus:** Agentic AI exploration in the healthcare domain.
+- Exploring AI agent orchestration, validation, and safe structured outputs for medical workflows.
 - **Repo:** [Khuxhy/MedAgent-](https://github.com/Khuxhy/MedAgent-)
 
 </details>
 
 <details>
-<summary><strong>🐸 Frog Chaos</strong> — <em>Interactive Web Game / App (JavaScript)</em></summary>
+<summary><strong>🔍 VisionGuard</strong> — <em>Unsupervised Visual Anomaly Detection (Python · PyTorch · Anomalib · Streamlit)</em></summary>
 <br/>
 
-- **Focus:** Frontend interactivity and game logic in JavaScript.
-- **Repo:** [Khuxhy/frog-chaos](https://github.com/Khuxhy/frog-chaos)
+- Local-first industrial defect detection using PatchCore (`1.0000` Image AUROC on MVTec AD `bottle`).
+- **Repo:** [Khuxhy/Vision-Guard-](https://github.com/Khuxhy/Vision-Guard-)
 
 </details>
 
----
+<details>
+<summary><strong>🐸 Frog Chaos</strong> — <em>Interactive Web Game (JavaScript)</em></summary>
+<br/>
 
-### 🛠️ Tech Stack
+- Browser-based interactive game built with JavaScript.
+- **Repo:** [Khuxhy/frog-chaos](https://github.com/Khuxhy/frog-chaos)
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+</details>
 
 ---
 
@@ -88,18 +146,4 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Khuxhy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Khuxhy GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khuxhy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-</div>
-
-<details>
-<summary><strong>🔥 View Contribution Streak</strong></summary>
-<br/>
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Khuxhy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-</details>
-
----
-
-<div align="center">
-  <sub>Thanks for visiting! ⭐</sub>
 </div>
