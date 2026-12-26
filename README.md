@@ -105,6 +105,15 @@ I design and build end-to-end **AI systems**—from **LLM workflows, RAG pipelin
 
 ### 🚀 Featured Projects
 
+<details open>
+<summary><strong>📅 k.day</strong> — <em>Minimal Menu Bar Calendar & Daily To-Do App (Tauri v2 · React · Rust)</em></summary>
+<br/>
+
+- Cross-platform menu bar / system tray calendar with natural-language capture, recurring tasks, carry-forward sweep ritual, custom `.json` themes, and **Bagira** — an optional interactive black Persian cat companion with orange eyes!
+- **Repo:** [Khuxhy/K.day](https://github.com/Khuxhy/K.day) · **One-click download:** [Latest Release (macOS · Windows · Linux)](https://github.com/Khuxhy/K.day/releases/latest)
+
+</details>
+
 <details>
 <summary><strong>🤖 Enterprise AI Assistant</strong> — <em>LLM Workflows & Backend Integration (Python)</em></summary>
 <br/>
@@ -140,3 +149,11 @@ I design and build end-to-end **AI systems**—from **LLM workflows, RAG pipelin
 - **Repo:** [Khuxhy/frog-chaos](https://github.com/Khuxhy/frog-chaos)
 
 </details>
+
+---
+
+<div align="center">
+  <img src="assets/bagira.gif" alt="Bagira the black Persian cat" width="180" />
+  <br/>
+  <sub><em>Bagira is my beloved babycat — hope he keeps you company & cheers you up too 🐈‍⬛</em></sub>
+</div>
