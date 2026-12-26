@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/Khuxhy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sakshi+(Khuxhy)+%F0%9F%91%8B;AI+Engineer+%E2%80%A2+LLMs+%E2%80%A2+Agents+%E2%80%A2+RAG;Machine+Learning+%26+Computer+Vision;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangGraph+%E2%80%A2+PyTorch" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Khuxhy+%F0%9F%91%8B;AI+Engineer+%E2%80%A2+LLMs+%E2%80%A2+Agents+%E2%80%A2+RAG;Machine+Learning+%26+Computer+Vision;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangGraph+%E2%80%A2+PyTorch" alt="Typing SVG" />
 </a>
 
 <br/>
